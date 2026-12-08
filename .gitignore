@@ -1,0 +1,31 @@
+# Materiale del cliente e dati generati (restano solo in locale)
+input/
+ricerca/
+controllo/
+settimana/
+report/
+copy/
+*.docx
+*.xlsx
+
+# Remotion: dipendenze, render, media e file dei singoli video
+remotion/node_modules/
+remotion/out/
+remotion/public/
+remotion/props_*.json
+remotion/spec_*.json
+remotion/*.tsv
+remotion/*.log
+
+# Media ovunque
+*.mp4
+*.mov
+*.mp3
+*.wav
+
+# File locali e segreti
+__pycache__/
+*.pyc
+.env
+.env.*
+.claude/settings.local.json
